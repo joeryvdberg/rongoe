@@ -1,7 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { parseCompetitionSnapshot, competitionRecencyScore } from "../src/competition-parse.js";
 
-const SOURCE_URL = "https://www.powerleague.com/nl/competitie?league_id=a2354831-ca4a-e7a8-f514-6f7b98ac035a&division_id=a2354831-ca4a-e7a8-f514-6f7b986f095a";
+const SOURCE_URL = "https://www.powerleague.com/nl/competitie?league_id=ca7237ec-9b74-7096-fb14-3d6298549998&division_id=ca7237ec-9b74-7096-fb14-3d62e80b9c98";
 const OUT_PATH = new URL("../public/competition-live.json", import.meta.url);
 
 
@@ -34,7 +34,7 @@ if (parsedBody.standings.length < 6 || parsedBody.nextGames.length < 1) {
 
 const parsed = {
   sourceUrl: SOURCE_URL,
-  leagueName: "Thursday Late League S40",
+  leagueName: "Thursday Late League S41",
   city: "Amsterdam",
   venue: "Sportspark Olympiaplein",
   format: "Men's 5s",

@@ -7,26 +7,26 @@ const SUPABASE_URL = "https://egdsaevqmnwelliroztr.supabase.co";
 const SUPABASE_KEY = "sb_publishable_2xhR-vsq212VM6HWTgy6GQ_3nHZs0-h";
 const db = createClient(SUPABASE_URL, SUPABASE_KEY);
 const PUBLIC_VOTER_ID = 9999;
-// S38 votes remain archived in Supabase because public RLS does not allow
-// deleting them. Only votes cast after the S40 reset are loaded by the app.
-const MOTM_SEASON_RESET_DATE = "2026-09-01";
+// Older votes remain archived in Supabase because public RLS does not allow
+// deleting them. Only votes cast after the S41 reset are loaded by the app.
+const MOTM_SEASON_RESET_DATE = "2026-12-15";
 
 // ── DEFAULTS ──────────────────────────────────────────────────────────────────
 const DEFAULT_DATES = [
-  { date: "2026-08-20", match_count: 1 },
-  { date: "2026-08-27", match_count: 1 },
-  { date: "2026-09-03", match_count: 1 },
-  { date: "2026-09-10", match_count: 1 },
-  { date: "2026-09-17", match_count: 1 },
-  { date: "2026-09-24", match_count: 1 },
-  { date: "2026-10-01", match_count: 1 },
-  { date: "2026-10-08", match_count: 1 },
-  { date: "2026-10-15", match_count: 1 },
-  { date: "2026-10-22", match_count: 1 },
-  { date: "2026-10-29", match_count: 1 },
-  { date: "2026-11-05", match_count: 1 },
-  { date: "2026-11-12", match_count: 1 },
-  { date: "2026-11-19", match_count: 1 },
+  { date: "2026-11-26", match_count: 1 },
+  { date: "2026-12-03", match_count: 1 },
+  { date: "2026-12-10", match_count: 1 },
+  { date: "2026-12-17", match_count: 1 },
+  { date: "2027-01-07", match_count: 1 },
+  { date: "2027-01-14", match_count: 1 },
+  { date: "2027-01-21", match_count: 1 },
+  { date: "2027-01-28", match_count: 1 },
+  { date: "2027-02-04", match_count: 1 },
+  { date: "2027-02-11", match_count: 1 },
+  { date: "2027-02-18", match_count: 1 },
+  { date: "2027-02-25", match_count: 1 },
+  { date: "2027-03-04", match_count: 1 },
+  { date: "2027-03-11", match_count: 1 },
 ];
 
 const DEFAULT_PLAYERS = [
@@ -41,49 +41,48 @@ const DEFAULT_PLAYERS = [
 ];
 
 const COMPETITION_INFO = {
-  sourceUrl: "https://www.powerleague.com/nl/competitie?league_id=a2354831-ca4a-e7a8-f514-6f7b98ac035a&division_id=a2354831-ca4a-e7a8-f514-6f7b986f095a",
-  leagueName: "Thursday Late League S40",
+  sourceUrl: "https://www.powerleague.com/nl/competitie?league_id=ca7237ec-9b74-7096-fb14-3d6298549998&division_id=ca7237ec-9b74-7096-fb14-3d62e80b9c98",
+  leagueName: "Thursday Late League S41",
   city: "Amsterdam",
   venue: "Sportspark Olympiaplein",
   format: "Men's 5s",
   gameDay: "Donderdag",
   gamePrice: "EUR 57.00 per game",
-  updatedLabel: "Bijgewerkt op 28-08-2026",
+  updatedLabel: "Bijgewerkt op 15-12-2026",
   topTeams: [
-    { pos: 1, club: "Gunners 071 !", played: 2, won: 2, points: 6 },
-    { pos: 2, club: "Connaisseurs", played: 2, won: 2, points: 6 },
-    { pos: 3, club: "M1 Capital & Co", played: 2, won: 1, points: 4 },
+    { pos: 1, club: "De Meer", played: 4, won: 3, points: 9 },
+    { pos: 2, club: "Los Fuegos", played: 2, won: 2, points: 6 },
+    { pos: 3, club: "F.C. F.P.", played: 3, won: 2, points: 6 },
   ],
   standings: [
-    { pos: 1, club: "Gunners 071 !", played: 2, won: 2, drawn: 0, lost: 0, gf: 24, ga: 6, gd: 18, points: 6 },
-    { pos: 2, club: "Connaisseurs", played: 2, won: 2, drawn: 0, lost: 0, gf: 29, ga: 13, gd: 16, points: 6 },
-    { pos: 3, club: "M1 Capital & Co", played: 2, won: 1, drawn: 1, lost: 0, gf: 8, ga: 3, gd: 5, points: 4 },
-    { pos: 4, club: "Glory Boyz FC", played: 2, won: 1, drawn: 0, lost: 1, gf: 14, ga: 12, gd: 2, points: 3 },
-    { pos: 5, club: "FC Ounce", played: 2, won: 1, drawn: 0, lost: 1, gf: 10, ga: 11, gd: -1, points: 3 },
-    { pos: 6, club: "Overdie Metals United", played: 2, won: 0, drawn: 1, lost: 1, gf: 6, ga: 19, gd: -13, points: 1 },
-    { pos: 7, club: "Le Coq Sportif", played: 2, won: 0, drawn: 0, lost: 2, gf: 3, ga: 13, gd: -10, points: 0 },
-    { pos: 8, club: "Bal Nassr", played: 2, won: 0, drawn: 0, lost: 2, gf: 10, ga: 27, gd: -17, points: 0 },
+    { pos: 1, club: "De Meer", played: 4, won: 3, drawn: 0, lost: 1, gf: 36, ga: 20, gd: 16, points: 9 },
+    { pos: 2, club: "Los Fuegos", played: 2, won: 2, drawn: 0, lost: 0, gf: 18, ga: 7, gd: 11, points: 6 },
+    { pos: 3, club: "F.C. F.P.", played: 3, won: 2, drawn: 0, lost: 1, gf: 28, ga: 29, gd: -1, points: 6 },
+    { pos: 4, club: "Tetterode", played: 2, won: 1, drawn: 0, lost: 1, gf: 14, ga: 11, gd: 3, points: 3 },
+    { pos: 5, club: "The Mohicans", played: 3, won: 1, drawn: 0, lost: 2, gf: 24, ga: 22, gd: 2, points: 3 },
+    { pos: 6, club: "Glory Boyz FC", played: 3, won: 1, drawn: 0, lost: 2, gf: 17, ga: 22, gd: -5, points: 3 },
+    { pos: 7, club: "Fiorentina Turner", played: 3, won: 1, drawn: 0, lost: 2, gf: 25, ga: 31, gd: -6, points: 3 },
+    { pos: 8, club: "Random City 2", played: 2, won: 0, drawn: 0, lost: 2, gf: 0, ga: 20, gd: -20, points: 0 },
   ],
   nextGames: [
-    { date: "03/09/2026", time: "19:00", home: "Gunners 071 !", away: "Glory Boyz FC" },
-    { date: "10/09/2026", time: "20:00", home: "Glory Boyz FC", away: "Le Coq Sportif" },
-    { date: "17/09/2026", time: "20:00", home: "Bal Nassr", away: "Glory Boyz FC" },
-    { date: "24/09/2026", time: "21:00", home: "Glory Boyz FC", away: "M1 Capital & Co" },
-    { date: "01/10/2026", time: "21:00", home: "Glory Boyz FC", away: "Overdie Metals United" },
-    { date: "08/10/2026", time: "19:00", home: "Connaisseurs", away: "Glory Boyz FC" },
-    { date: "15/10/2026", time: "20:00", home: "Glory Boyz FC", away: "FC Ounce" },
-    { date: "22/10/2026", time: "20:00", home: "Glory Boyz FC", away: "Gunners 071 !" },
-    { date: "29/10/2026", time: "21:00", home: "Le Coq Sportif", away: "Glory Boyz FC" },
-    { date: "05/11/2026", time: "21:00", home: "Glory Boyz FC", away: "Bal Nassr" },
-    { date: "12/11/2026", time: "19:00", home: "M1 Capital & Co", away: "Glory Boyz FC" },
-    { date: "19/11/2026", time: "19:00", home: "Overdie Metals United", away: "Glory Boyz FC" },
+    { date: "17/12/2026", time: "21:00", home: "Glory Boyz FC", away: "Tetterode" },
+    { date: "07/01/2027", time: "20:00", home: "Random City 2", away: "Glory Boyz FC" },
+    { date: "14/01/2027", time: "21:00", home: "Glory Boyz FC", away: "Fiorentina Turner" },
+    { date: "21/01/2027", time: "17:00", home: "Glory Boyz FC", away: "The Mohicans" },
+    { date: "28/01/2027", time: "19:00", home: "F.C. F.P.", away: "Glory Boyz FC" },
+    { date: "04/02/2027", time: "20:00", home: "Glory Boyz FC", away: "Los Fuegos" },
+    { date: "11/02/2027", time: "21:00", home: "Glory Boyz FC", away: "De Meer" },
+    { date: "18/02/2027", time: "16:00", home: "Tetterode", away: "Glory Boyz FC" },
+    { date: "25/02/2027", time: "17:00", home: "Glory Boyz FC", away: "Random City 2" },
+    { date: "04/03/2027", time: "19:00", home: "Fiorentina Turner", away: "Glory Boyz FC" },
+    { date: "11/03/2027", time: "20:00", home: "The Mohicans", away: "Glory Boyz FC" },
   ],
-  lastRoundLabel: "27/08/2026",
+  lastRoundLabel: "10/12/2026",
   lastRoundResults: [
-    { home: "FC Ounce", homeScore: 2, awayScore: 7, away: "Glory Boyz FC" },
-    { home: "Bal Nassr", homeScore: 6, awayScore: 19, away: "Gunners 071 !" },
-    { home: "Le Coq Sportif", homeScore: 3, awayScore: 8, away: "M1 Capital & Co" },
-    { home: "Connaisseurs", homeScore: 19, awayScore: 6, away: "Overdie Metals United" },
+    { home: "De Meer", homeScore: 6, awayScore: 8, away: "Glory Boyz FC" },
+    { home: "The Mohicans", homeScore: 4, awayScore: 10, away: "Los Fuegos" },
+    { home: "Tetterode", homeScore: 10, awayScore: 0, away: "Random City 2" },
+    { home: "Fiorentina Turner", homeScore: 9, awayScore: 16, away: "F.C. F.P." },
   ],
 };
 const COMPETITION_FEED_PATH = `${import.meta.env.BASE_URL}competition-live.json`;
