@@ -30,14 +30,16 @@ const DEFAULT_DATES = [
 ];
 
 const DEFAULT_PLAYERS = [
-  { id: 1, name: "Speler 1", role: "keeper", sort_order: 0, injury_status: "fit" },
-  { id: 2, name: "Speler 2", role: "veld",   sort_order: 1, injury_status: "fit" },
-  { id: 3, name: "Speler 3", role: "veld",   sort_order: 2, injury_status: "fit" },
-  { id: 4, name: "Speler 4", role: "veld",   sort_order: 3, injury_status: "fit" },
-  { id: 5, name: "Speler 5", role: "veld",   sort_order: 4, injury_status: "fit" },
-  { id: 6, name: "Speler 6", role: "veld",   sort_order: 5, injury_status: "fit" },
-  { id: 7, name: "Speler 7", role: "veld",   sort_order: 6, injury_status: "fit" },
-  { id: 8, name: "Speler 8", role: "veld",   sort_order: 7, injury_status: "fit" },
+  { id: 1, name: "Phro", role: "keeper", sort_order: 0, injury_status: "fit" },
+  { id: 2, name: "Job", role: "veld", sort_order: 1, injury_status: "fit" },
+  { id: 3, name: "Robert", role: "veld", sort_order: 2, injury_status: "fit" },
+  { id: 4, name: "Dul", role: "veld", sort_order: 3, injury_status: "fit" },
+  { id: 5, name: "Jurre", role: "veld", sort_order: 4, injury_status: "fit" },
+  { id: 6, name: "Ruben", role: "veld", sort_order: 5, injury_status: "fit" },
+  { id: 7, name: "Joenes", role: "veld", sort_order: 6, injury_status: "fit" },
+  { id: 8, name: "Jelle", role: "veld", sort_order: 7, injury_status: "fit" },
+  { id: 1776068330436, name: "Thomas", role: "veld", sort_order: 8, injury_status: "fit" },
+  { id: 1776068333612, name: "Joery", role: "veld", sort_order: 9, injury_status: "fit" },
 ];
 
 const COMPETITION_INFO = {
@@ -932,6 +934,15 @@ export default function App() {
 
   // ── LOAD ALL DATA FROM SUPABASE ──────────────────────────────────────────────
   useEffect(() => {
+    // Supabase may be paused or temporarily unreachable. Never keep the app on
+    // the splash screen indefinitely: after four seconds, open with the local
+    // S41 players, dates and competition feed. Live database data can still
+    // replace these defaults if the request completes later.
+    const fallbackTimer = setTimeout(() => {
+      setPlayers(current => current.length ? current : DEFAULT_PLAYERS);
+      setLoading(false);
+    }, 4000);
+
     async function loadAll() {
       try {
         // Load players
@@ -1048,7 +1059,8 @@ export default function App() {
       }
       setLoading(false);
     }
-    loadAll();
+    loadAll().finally(() => clearTimeout(fallbackTimer));
+    return () => clearTimeout(fallbackTimer);
   }, []);
 
   function notify(msg, err) {
