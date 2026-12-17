@@ -6,46 +6,58 @@
   "format": "Men's 5s",
   "gameDay": "Donderdag",
   "gamePrice": "EUR 57.00 per game",
-  "updatedLabel": "Live sync op 17-12-2026, 18:39:07",
+  "updatedLabel": "Live sync op 17-12-2026, 22:29:26",
   "standings": [
     {
       "pos": 1,
       "club": "De Meer",
-      "played": 4,
-      "won": 3,
+      "played": 5,
+      "won": 4,
       "drawn": 0,
       "lost": 1,
-      "gf": 36,
-      "ga": 20,
-      "gd": 16,
-      "points": 9
+      "gf": 41,
+      "ga": 23,
+      "gd": 18,
+      "points": 12
     },
     {
       "pos": 2,
       "club": "Los Fuegos",
-      "played": 2,
-      "won": 2,
+      "played": 3,
+      "won": 3,
       "drawn": 0,
       "lost": 0,
-      "gf": 18,
+      "gf": 28,
       "ga": 7,
-      "gd": 11,
-      "points": 6
+      "gd": 21,
+      "points": 9
     },
     {
       "pos": 3,
       "club": "F.C. F.P.",
-      "played": 3,
-      "won": 2,
+      "played": 4,
+      "won": 3,
       "drawn": 0,
       "lost": 1,
-      "gf": 28,
-      "ga": 29,
-      "gd": -1,
-      "points": 6
+      "gf": 34,
+      "ga": 32,
+      "gd": 2,
+      "points": 9
     },
     {
       "pos": 4,
+      "club": "Fiorentina Turner",
+      "played": 4,
+      "won": 2,
+      "drawn": 0,
+      "lost": 2,
+      "gf": 35,
+      "ga": 31,
+      "gd": 4,
+      "points": 6
+    },
+    {
+      "pos": 5,
       "club": "Tetterode",
       "played": 2,
       "won": 1,
@@ -57,51 +69,39 @@
       "points": 3
     },
     {
-      "pos": 5,
-      "club": "The Mohicans",
-      "played": 3,
-      "won": 1,
-      "drawn": 0,
-      "lost": 2,
-      "gf": 24,
-      "ga": 22,
-      "gd": 2,
-      "points": 3
-    },
-    {
       "pos": 6,
-      "club": "Glory Boyz FC",
-      "played": 3,
+      "club": "The Mohicans",
+      "played": 4,
       "won": 1,
       "drawn": 0,
-      "lost": 2,
-      "gf": 17,
-      "ga": 22,
-      "gd": -5,
+      "lost": 3,
+      "gf": 27,
+      "ga": 27,
+      "gd": 0,
       "points": 3
     },
     {
       "pos": 7,
-      "club": "Fiorentina Turner",
-      "played": 3,
+      "club": "Glory Boyz FC",
+      "played": 4,
       "won": 1,
       "drawn": 0,
-      "lost": 2,
-      "gf": 25,
-      "ga": 31,
-      "gd": -6,
+      "lost": 3,
+      "gf": 20,
+      "ga": 28,
+      "gd": -8,
       "points": 3
     },
     {
       "pos": 8,
       "club": "Random City 2",
-      "played": 2,
+      "played": 4,
       "won": 0,
       "drawn": 0,
-      "lost": 2,
+      "lost": 4,
       "gf": 0,
-      "ga": 20,
-      "gd": -20,
+      "ga": 40,
+      "gd": -40,
       "points": 0
     }
   ],
@@ -109,51 +109,27 @@
     {
       "pos": 1,
       "club": "De Meer",
-      "played": 4,
-      "won": 3,
-      "points": 9
+      "played": 5,
+      "won": 4,
+      "points": 12
     },
     {
       "pos": 2,
       "club": "Los Fuegos",
-      "played": 2,
-      "won": 2,
-      "points": 6
+      "played": 3,
+      "won": 3,
+      "points": 9
     },
     {
       "pos": 3,
       "club": "F.C. F.P.",
-      "played": 3,
-      "won": 2,
-      "points": 6
+      "played": 4,
+      "won": 3,
+      "points": 9
     }
   ],
   "nextGames": [
     {
-      "date": "17/12/2026",
-      "time": "19:00",
-      "home": "F.C. F.P.",
-      "away": "Glory Boyz FC"
-    },
-    {
-      "date": "17/12/2026",
-      "time": "20:00",
-      "home": "Los Fuegos",
-      "away": "Random City 2"
-    },
-    {
-      "date": "17/12/2026",
-      "time": "20:00",
-      "home": "Random City 2",
-      "away": "Fiorentina Turner"
-    },
-    {
-      "date": "17/12/2026",
-      "time": "20:00",
-      "home": "De Meer",
-      "away": "The Mohicans"
-    },
-    {
       "date": "07/01/2027",
       "time": "20:00",
       "home": "Random City 2",
@@ -382,31 +358,25 @@
       "away": "Random City 2"
     }
   ],
-  "lastRoundLabel": "10/12/2026",
+  "lastRoundLabel": "17/12/2026",
   "lastRoundResults": [
     {
-      "home": "De Meer",
-      "homeScore": 6,
-      "awayScore": 8,
-      "away": "Glory Boyz FC"
-    },
-    {
-      "home": "The Mohicans",
-      "homeScore": 4,
+      "home": "Random City 2",
+      "homeScore": 0,
       "awayScore": 10,
-      "away": "Los Fuegos"
+      "away": "Fiorentina Turner"
     },
     {
-      "home": "Tetterode",
-      "homeScore": 10,
-      "awayScore": 0,
-      "away": "Random City 2"
+      "home": "De Meer",
+      "homeScore": 5,
+      "awayScore": 3,
+      "away": "The Mohicans"
     },
     {
-      "home": "Fiorentina Turner",
-      "homeScore": 9,
-      "awayScore": 16,
-      "away": "F.C. F.P."
+      "home": "F.C. F.P.",
+      "homeScore": 6,
+      "awayScore": 3,
+      "away": "Glory Boyz FC"
     }
   ]
 }
