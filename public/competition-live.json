@@ -6,7 +6,7 @@
   "format": "Men's 5s",
   "gameDay": "Donderdag",
   "gamePrice": "EUR 57.00 per game",
-  "updatedLabel": "Live sync op 17-12-2026, 13:39:27",
+  "updatedLabel": "Live sync op 17-12-2026, 18:39:07",
   "standings": [
     {
       "pos": 1,
@@ -131,6 +131,12 @@
   "nextGames": [
     {
       "date": "17/12/2026",
+      "time": "19:00",
+      "home": "F.C. F.P.",
+      "away": "Glory Boyz FC"
+    },
+    {
+      "date": "17/12/2026",
       "time": "20:00",
       "home": "Los Fuegos",
       "away": "Random City 2"
@@ -146,12 +152,6 @@
       "time": "20:00",
       "home": "De Meer",
       "away": "The Mohicans"
-    },
-    {
-      "date": "17/12/2026",
-      "time": "21:00",
-      "home": "Glory Boyz FC",
-      "away": "Tetterode"
     },
     {
       "date": "07/01/2027",
@@ -230,12 +230,6 @@
       "time": "19:00",
       "home": "The Mohicans",
       "away": "Fiorentina Turner"
-    },
-    {
-      "date": "28/01/2027",
-      "time": "19:00",
-      "home": "F.C. F.P.",
-      "away": "Glory Boyz FC"
     },
     {
       "date": "28/01/2027",
